@@ -35,3 +35,4 @@ This project analyzes the sales performance, item visibility, and outlet-level m
 
 ---
 *Developed by Rajdeep - 2026*
+<img width="1278" height="709" alt="Screenshot 2026-03-31 225809" src="https://github.com/user-attachments/assets/9fa2752c-34c2-4b22-8294-fe3b9a68e3e3" />
